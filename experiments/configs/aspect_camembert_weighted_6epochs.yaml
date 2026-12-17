@@ -1,0 +1,15 @@
+run_id: aspect_camembert_weighted_6epochs
+model_name: camembert-base
+seed: 42
+split_id: full-corpus-seed42
+splits_dir: data/processed/splits
+dataset_path: data/raw/Dataset_full.csv
+runs_dir: experiments/runs
+max_sequence_length: 128
+batch_size: 16
+learning_rate: 2.0e-5
+optimizer: adamw
+weight_decay: 0.01
+num_epochs: 6
+loss: weighted_bce
+threshold: 0.5

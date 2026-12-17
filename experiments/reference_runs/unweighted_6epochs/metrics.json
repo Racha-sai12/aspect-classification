@@ -1,0 +1,77 @@
+{
+  "selected_epoch": 6,
+  "validation": {
+    "per_label": {
+      "presentation": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "content": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "design": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "general": {
+        "precision": 0.6137931034482759,
+        "recall": 0.536144578313253,
+        "f1": 0.572347266881029
+      },
+      "communication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "structure": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "macro_f1": 0.09539121114683817,
+    "hamming_score": 0.8131868131868132,
+    "hamming_loss": 0.18681318681318682
+  },
+  "test": {
+    "per_label": {
+      "presentation": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "content": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "design": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "general": {
+        "precision": 0.5594405594405595,
+        "recall": 0.4968944099378882,
+        "f1": 0.5263157894736842
+      },
+      "communication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "structure": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "macro_f1": 0.08771929824561403,
+    "hamming_score": 0.8137254901960784,
+    "hamming_loss": 0.18627450980392157
+  }
+}

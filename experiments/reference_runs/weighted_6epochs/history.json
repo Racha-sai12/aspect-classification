@@ -1,0 +1,89 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.1131887097856892,
+      "val_macro_f1": 0.19747869940647178,
+      "val_hamming_score": 0.4908424908424909,
+      "val_per_label_f1": {
+        "presentation": 0.17391304347826086,
+        "content": 0.0,
+        "design": 0.1391304347826087,
+        "general": 0.5146804835924007,
+        "communication": 0.16216216216216217,
+        "structure": 0.19498607242339833
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.0905571993607193,
+      "val_macro_f1": 0.31987345807053136,
+      "val_hamming_score": 0.49743589743589745,
+      "val_per_label_f1": {
+        "presentation": 0.37017994858611825,
+        "content": 0.4270833333333333,
+        "design": 0.18412698412698414,
+        "general": 0.49390243902439024,
+        "communication": 0.22875816993464052,
+        "structure": 0.21518987341772153
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.03929575788441,
+      "val_macro_f1": 0.3163977958993606,
+      "val_hamming_score": 0.5923076923076923,
+      "val_per_label_f1": {
+        "presentation": 0.30638297872340425,
+        "content": 0.4359861591695502,
+        "design": 0.16597510373443983,
+        "general": 0.5454545454545454,
+        "communication": 0.23166023166023167,
+        "structure": 0.21292775665399238
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.006743514270925,
+      "val_macro_f1": 0.3429907400976551,
+      "val_hamming_score": 0.5553113553113553,
+      "val_per_label_f1": {
+        "presentation": 0.3909348441926346,
+        "content": 0.4393063583815029,
+        "design": 0.1893939393939394,
+        "general": 0.5681159420289855,
+        "communication": 0.22939068100358423,
+        "structure": 0.2408026755852843
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.9700725438879497,
+      "val_macro_f1": 0.3458163550523137,
+      "val_hamming_score": 0.5457875457875458,
+      "val_per_label_f1": {
+        "presentation": 0.4020618556701031,
+        "content": 0.44680851063829785,
+        "design": 0.2229965156794425,
+        "general": 0.5393939393939394,
+        "communication": 0.2305084745762712,
+        "structure": 0.2331288343558282
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9503752082141478,
+      "val_macro_f1": 0.3453495710678771,
+      "val_hamming_score": 0.5355311355311355,
+      "val_per_label_f1": {
+        "presentation": 0.3695652173913043,
+        "content": 0.45394736842105265,
+        "design": 0.2214765100671141,
+        "general": 0.5407166123778502,
+        "communication": 0.23270440251572327,
+        "structure": 0.2536873156342183
+      }
+    }
+  ],
+  "best_epoch": 5
+}

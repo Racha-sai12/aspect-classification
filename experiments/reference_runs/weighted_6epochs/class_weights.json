@@ -1,0 +1,19 @@
+{
+  "scheme": "negative_train / positive_train",
+  "class_order": [
+    "presentation",
+    "content",
+    "design",
+    "general",
+    "communication",
+    "structure"
+  ],
+  "weights": {
+    "presentation": 3.7180616740088106,
+    "content": 2.2065868263473054,
+    "design": 10.516129032258064,
+    "general": 1.8790322580645162,
+    "communication": 8.736363636363636,
+    "structure": 6.7328519855595665
+  }
+}

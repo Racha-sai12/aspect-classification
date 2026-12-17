@@ -1,0 +1,5 @@
+{
+  "status": "succeeded",
+  "finished": "2026-12-17 14:46:29",
+  "checkpoint": "experiments/runs/aspect_camembert_unweighted_bce_motivation_split_6epochs/checkpoint/model.pt"
+}

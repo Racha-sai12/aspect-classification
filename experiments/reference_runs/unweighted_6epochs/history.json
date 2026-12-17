@@ -1,0 +1,89 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5393995513666922,
+      "val_macro_f1": 0.0,
+      "val_hamming_score": 0.8010989010989011,
+      "val_per_label_f1": {
+        "presentation": 0.0,
+        "content": 0.0,
+        "design": 0.0,
+        "general": 0.0,
+        "communication": 0.0,
+        "structure": 0.0
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.49304224217115944,
+      "val_macro_f1": 0.0,
+      "val_hamming_score": 0.8010989010989011,
+      "val_per_label_f1": {
+        "presentation": 0.0,
+        "content": 0.0,
+        "design": 0.0,
+        "general": 0.0,
+        "communication": 0.0,
+        "structure": 0.0
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4800236921257047,
+      "val_macro_f1": 0.0,
+      "val_hamming_score": 0.8010989010989011,
+      "val_per_label_f1": {
+        "presentation": 0.0,
+        "content": 0.0,
+        "design": 0.0,
+        "general": 0.0,
+        "communication": 0.0,
+        "structure": 0.0
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4692390036227098,
+      "val_macro_f1": 0.06510416666666667,
+      "val_hamming_score": 0.8047619047619048,
+      "val_per_label_f1": {
+        "presentation": 0.0,
+        "content": 0.0,
+        "design": 0.0,
+        "general": 0.390625,
+        "communication": 0.0,
+        "structure": 0.0
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.45793576783208706,
+      "val_macro_f1": 0.07936507936507936,
+      "val_hamming_score": 0.8095238095238095,
+      "val_per_label_f1": {
+        "presentation": 0.0,
+        "content": 0.0,
+        "design": 0.0,
+        "general": 0.47619047619047616,
+        "communication": 0.0,
+        "structure": 0.0
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.4451466102653475,
+      "val_macro_f1": 0.09539121114683817,
+      "val_hamming_score": 0.8131868131868132,
+      "val_per_label_f1": {
+        "presentation": 0.0,
+        "content": 0.0,
+        "design": 0.0,
+        "general": 0.572347266881029,
+        "communication": 0.0,
+        "structure": 0.0
+      }
+    }
+  ],
+  "best_epoch": 6
+}

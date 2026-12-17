@@ -1,0 +1,14 @@
+{
+  "dataset_version": "dc453727f54f3b12",
+  "aspect_dataset_version": "bf72d94a5da0de8b",
+  "split_id": "full-corpus-seed42",
+  "seed": 42,
+  "device": "cpu",
+  "cuda_available": false,
+  "gpu_name": null,
+  "class_weights": null,
+  "python": "3.15.2",
+  "torch": "2.15.0",
+  "transformers": "5.27.1",
+  "scikit-learn": "1.10.0"
+}

@@ -1,0 +1,21 @@
+{
+  "dataset_version": "dc453727f54f3b12",
+  "aspect_dataset_version": "bf72d94a5da0de8b",
+  "split_id": "full-corpus-seed42",
+  "seed": 42,
+  "device": "cpu",
+  "cuda_available": false,
+  "gpu_name": null,
+  "class_weights": {
+    "presentation": 3.7180616740088106,
+    "content": 2.2065868263473054,
+    "design": 10.516129032258064,
+    "general": 1.8790322580645162,
+    "communication": 8.736363636363636,
+    "structure": 6.7328519855595665
+  },
+  "python": "3.15.2",
+  "torch": "2.15.0",
+  "transformers": "5.27.1",
+  "scikit-learn": "1.10.0"
+}
